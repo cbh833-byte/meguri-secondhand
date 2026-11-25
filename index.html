@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>巡日選物 MEGURI ｜ 日系簡約二手生活選物・讓舊物延續溫暖</title>
+  
+  <!-- 品牌 Favicon (日系家紋) -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo-symbol.svg">
+
+  <!-- Google Fonts: 思源宋體、思源黑體、Zen Maru Gothic (日系圓潤手感) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons (日系極簡線性圖示庫) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- 自訂日系樣式表 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= 頂部導航列 ================= -->
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-inner">
+        <!-- 品牌識別 (日系家紋標誌) -->
+        <a href="#" class="brand-logo">
+          <img src="assets/logo-symbol.svg" alt="巡日選物 家紋標誌" class="brand-logo-symbol">
+          <div class="brand-titles">
+            <div style="display: flex; align-items: center; gap: 0.4rem;">
+              <span class="brand-name">巡日選物</span>
+              <span class="hanko-stamp" style="font-size: 0.65rem; padding: 1px 4px;">古物</span>
+            </div>
+            <span class="brand-sub">MEGURI ・ CIRCULAR LIFE</span>
+          </div>
+        </a>
+
+        <!-- 主導航選單 -->
+        <nav class="nav-links">
+          <a href="#" class="nav-link active">首頁</a>
+          <a href="#catalogSection" class="nav-link">商品選品</a>
+          <a href="#storySection" class="nav-link">物盡其用理念</a>
+          <a href="#processSection" class="nav-link">讓藏寄賣</a>
+          <a href="#faqSection" class="nav-link">選購須知</a>
+        </nav>
+
+        <!-- 右側操作按鈕 -->
+        <div class="nav-actions">
+          <!-- 收藏清單按鈕 -->
+          <button class="icon-btn" onclick="openWishlistDrawer()" title="查看收藏清單">
+            <i data-lucide="heart" style="width: 20px; height: 20px;"></i>
+            <span class="badge-count" id="wishlistBadge" style="display: none;">0</span>
+          </button>
+
+          <!-- 購物車按鈕 -->
+          <button class="icon-btn" onclick="openCartDrawer()" title="查看購物車">
+            <i data-lucide="shopping-bag" style="width: 20px; height: 20px;"></i>
+            <span class="badge-count" id="cartBadge" style="display: none;">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= 首頁橫幅 Hero Section ================= -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <!-- 左側文案 -->
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="hanko-stamp">めぐり</span>
+            <span>物と人をつなぐ・循環生活雜貨</span>
+          </div>
+
+          <h1 class="hero-title">
+            讓每一件溫暖物件，<br>
+            遇見下一段<span>被珍惜的時光</span>。
+          </h1>
+
+          <p class="hero-desc">
+            漫步在簡約日系的生活器物之間。我們嚴選並細心清潔每一件二手好物，
+            在米白與天然原木的溫和質地中，為書籍、衣著、生活器具與老件尋找新的共伴者。
+            物盡其用，就是對日常最深沈的愛護。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#catalogSection" class="btn btn-primary">
+              <i data-lucide="sparkles" style="width: 16px; height: 16px;"></i>
+              探索日常良品
+            </a>
+            <a href="#storySection" class="btn btn-outline">
+              了解環保理念
+            </a>
+          </div>
+
+          <!-- 數據指示器 -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">1,420<span style="font-size: 1.1rem;">+</span></span>
+              <span class="stat-label">件流轉惜物</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">8,650<span style="font-size: 1.1rem;">kg</span></span>
+              <span class="stat-label">累計減碳貢獻</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">98.4<span style="font-size: 1.1rem;">%</span></span>
+              <span class="stat-label">滿意與珍惜度</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右側視覺相片 -->
+        <div class="hero-visual">
+          <div class="hero-main-img-box">
+            <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1000&q=80" 
+                 alt="日系生活選物與器皿" 
+                 class="hero-main-img">
+            
+            <div class="hero-tag-card">
+              <div class="hero-tag-icon">
+                <i data-lucide="leaf" style="width: 20px; height: 20px;"></i>
+              </div>
+              <div class="hero-tag-info">
+                <h4>本月永續主題：食器與書物</h4>
+                <p>95%成新・全品經天然茶樹精油深層消毒</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 理念承諾條狀區塊 Concept Strip ================= -->
+  <section class="concept-strip">
+    <div class="container">
+      <div class="concept-grid">
+        <div class="concept-item">
+          <div class="concept-icon">
+            <i data-lucide="shield-check" style="width: 22px; height: 22px;"></i>
+          </div>
+          <div class="concept-text">
+            <h4>嚴謹清潔消毒</h4>
+            <p>每件商品入庫均經超音波、紫外線或天然酵素洗滌，保證衛生無虞。</p>
+          </div>
+        </div>
+
+        <div class="concept-item">
+          <div class="concept-icon">
+            <i data-lucide="camera" style="width: 22px; height: 22px;"></i>
+          </div>
+          <div class="concept-text">
+            <h4>透明成色標準</h4>
+            <p>自然光實物拍攝，如實揭露使用痕跡與瑕疵，無過度修圖與濾鏡。</p>
+          </div>
+        </div>
+
+        <div class="concept-item">
+          <div class="concept-icon">
+            <i data-lucide="package" style="width: 22px; height: 22px;"></i>
+          </div>
+          <div class="concept-text">
+            <h4>100% 蜂巢紙無塑包裝</h4>
+            <p>優先使用乾淨再生紙箱與紙膠帶封裝，包裹到府零塑膠負擔。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 商品選品與目錄 Catalog Section ================= -->
+  <main id="catalogSection" class="catalog-section">
+    <div class="container">
+      
+      <!-- 區塊頭部標題 -->
+      <div class="section-header">
+        <span class="section-eyebrow">SELECT VINTAGE & PRE-LOVED GOODS</span>
+        <h2 class="section-title">日々の道具・二手生活選品</h2>
+        <p class="section-desc">
+          每件器物皆經過細心整理與成色評估，只此一件的獨特緣分，等待融入您的日常生活。
+        </p>
+      </div>
+
+      <!-- 搜尋與篩選綜合工具列 -->
+      <div class="filter-toolbar">
+        <!-- 搜尋列與排序 -->
+        <div class="filter-search-row">
+          <div class="search-input-box">
+            <i data-lucide="search" class="search-icon" style="width: 18px; height: 18px;"></i>
+            <input type="text" id="searchInput" class="search-input" placeholder="搜尋商品名稱、材質、風格或前主人故事（例如：亞麻、咖啡、波佐見燒...）">
+            <button id="searchClearBtn" class="search-clear-btn" title="清除搜尋">
+              <i data-lucide="x" style="width: 16px; height: 16px;"></i>
+            </button>
+          </div>
+
+          <!-- 排序選單 -->
+          <select id="sortSelect" class="sort-select">
+            <option value="default">預設推薦排序</option>
+            <option value="newest">最新上架優先</option>
+            <option value="price-asc">價格：由低至高</option>
+            <option value="price-desc">價格：由高至低</option>
+            <option value="discount">省錢折扣最多</option>
+          </select>
+        </div>
+
+        <!-- 分類藥丸膠囊導航 (Categories) -->
+        <div class="category-pills" id="categoryPills">
+          <!-- 由 app.js 動態渲染 -->
+        </div>
+
+        <!-- 成色快篩與結果統計 -->
+        <div class="filter-sub-bar">
+          <div class="condition-filters">
+            <span class="cond-label">成色篩選：</span>
+            <button class="cond-btn active" data-cond="all">全部</button>
+            <button class="cond-btn" data-cond="A+">S/A+ 極美 (95%+)</button>
+            <button class="cond-btn" data-cond="A">A 良好 (90%)</button>
+            <button class="cond-btn" data-cond="B">B+ 歲月韻味</button>
+          </div>
+
+          <div class="results-stats" id="resultsStats">
+            正在計算良品數量...
+          </div>
+        </div>
+      </div>
+
+      <!-- 商品展示網格 (動態渲染) -->
+      <div class="product-grid" id="productsGrid">
+        <!-- 由 app.js 動態渲染 -->
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ================= 網站特色理念專區 Story Section ================= -->
+  <section id="storySection" class="story-section">
+    <div class="container">
+      <div class="story-grid">
+        <!-- 左側相片與引言 -->
+        <div class="story-img-wrap">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80" 
+               alt="日系自然風格陶器與日常器物" 
+               class="story-img">
+          
+          <div class="story-badge-quote">
+            <p>「這件茶器陪我度過了無數個專注寫作的清晨，希望下一位主人也能感受到其中的安寧。」</p>
+            <span>—— 來自前主人小林小姐的手寫寄語</span>
+          </div>
+        </div>
+
+        <!-- 右側理念內文 -->
+        <div class="story-content">
+          <div class="hero-eyebrow">
+            <span class="hanko-stamp">愛物惜物</span>
+            <span>MOTTAINAI & CIRCULAR REUSE</span>
+          </div>
+
+          <h2 class="font-serif">
+            物品的生命，<br>
+            在人與人之間延續流轉。
+          </h2>
+
+          <p>
+            在日語中，「勿体無い（Mottainai）」表達了對物品未能物盡其用的惋惜之情。
+            大量生產與快速消費的時代，許多優質的材質與工藝品，往往只因主人的生活形態改變而被遺忘在角落。
+          </p>
+
+          <p>
+            「巡日選物 MEGURI」創立的初衷，就是想讓每一件仍舊完好的舊衣、相機、書籍與手作陶瓷，
+            能跨越時間，在另一個懂它的人手中重新甦醒。
+            購買二手商品，不僅僅是平價的好選擇，更是對地球最溫和、最優雅的生活實踐。
+          </p>
+
+          <!-- 四大特點小卡 -->
+          <div class="story-pillars">
+            <div class="pillar-card">
+              <h4>
+                <i data-lucide="feather" style="width: 16px; height: 16px;"></i>
+                物的前世故事
+              </h4>
+              <p>每件商品皆附前任主人的心意信箋，感受器物傳承的溫度。</p>
+            </div>
+
+            <div class="pillar-card">
+              <h4>
+                <i data-lucide="leaf" style="width: 16px; height: 16px;"></i>
+                每單減碳計算
+              </h4>
+              <p>透明標示每件物品省下的碳排放，用具體行動愛護生活環境。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 讓藏寄賣流程 How it Works ================= -->
+  <section id="processSection" class="process-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">RECYCLE & PASS IT ON</span>
+        <h2 class="section-title">如何將閒置良品交託給我們？</h2>
+        <p class="section-desc">
+          若您身邊有不再常用但依然完好的美好器物，歡迎透過巡日的四步友善流程，為它尋找下一個家。
+        </p>
+      </div>
+
+      <div class="process-steps">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h4>線上初步估價</h4>
+          <p>加入巡日官方 LINE，拍照傳送物品外觀、標籤與現況，專人 24 小時內提供估價建議。</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h4>超商免運寄送</h4>
+          <p>確認讓藏後，我們提供 7-11 或全家店到店免運寄送代碼，在家即可輕鬆包裝寄出。</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h4>專業清潔與攝影</h4>
+          <p>工作室團隊進行專業殺菌消毒、細節成色判定，並以自然光拍攝生活感美照上架。</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <h4>售出結算回饋</h4>
+          <p>商品售出後立即通知並匯款，亦可轉換為巡日全站選物金，享受 10% 額外加碼。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 選購常見問答 FAQ ================= -->
+  <section id="faqSection" style="padding: 4.5rem 0; background-color: #FAF7F2; border-top: 1px solid rgba(130,107,84,0.14);">
+    <div class="container container-narrow">
+      <div class="section-header">
+        <span class="section-eyebrow">CUSTOMER SERVICE</span>
+        <h2 class="section-title">常見選購須知</h2>
+        <p class="section-desc">
+          二手物件皆為只此一件，為了讓您買得放心，請詳閱我們的貼心守則。
+        </p>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 1rem;">
+        <div style="background: #fff; padding: 1.5rem; border-radius: 8px; border: 1px solid rgba(130,107,84,0.14);">
+          <h4 style="font-size: 1rem; color: #826B54; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+            <i data-lucide="help-circle" style="width: 16px; height: 16px;"></i>
+            二手的衣物和食器，衛生狀況如何把關？
+          </h4>
+          <p style="font-size: 0.88rem; color: #5C554E; line-height: 1.7;">
+            所有上架的生活器具、陶瓷茶具均通過高溫紫外線殺菌及物理超音波清潔；衣物皆使用天然茶樹及羊毛專用環保洗劑洗滌平整，確認無異味無髒污方會封裝入庫。
+          </p>
+        </div>
+
+        <div style="background: #fff; padding: 1.5rem; border-radius: 8px; border: 1px solid rgba(130,107,84,0.14);">
+          <h4 style="font-size: 1rem; color: #826B54; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+            <i data-lucide="help-circle" style="width: 16px; height: 16px;"></i>
+            收到後若尺寸不合或不如預期，可以退換貨嗎？
+          </h4>
+          <p style="font-size: 0.88rem; color: #5C554E; line-height: 1.7;">
+            巡日選物全站遵循消費者保護法，享有到貨 7 天猶豫期（鑑賞期非試用期）。因多數商品為孤品（只有一件），若退貨無法提供同款換貨，將為您全額退款或轉為購物金。
+          </p>
+        </div>
+
+        <div style="background: #fff; padding: 1.5rem; border-radius: 8px; border: 1px solid rgba(130,107,84,0.14);">
+          <h4 style="font-size: 1rem; color: #826B54; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+            <i data-lucide="help-circle" style="width: 16px; height: 16px;"></i>
+            什麼是「綠色包裝承諾（折抵 $20）」？
+          </h4>
+          <p style="font-size: 0.88rem; color: #5C554E; line-height: 1.7;">
+            結帳時若勾選綠色包裝，我們將為您挑選乾淨二次利用的紙箱，並使用 100% 可自然分解的牛皮蜂巢緩衝紙替代塑膠氣泡袋，除了直接現金折抵 20 元，也大幅降低包材廢棄物。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 頁腳 Footer ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div style="display: flex; align-items: center; gap: 0.85rem; margin-bottom: 1rem;">
+            <img src="assets/logo-symbol.svg" alt="巡日選物 家紋" style="width: 44px; height: 44px; filter: brightness(1.2);">
+            <div>
+              <h3 style="margin-bottom: 2px;">巡日選物 MEGURI</h3>
+              <span style="font-size: 0.72rem; letter-spacing: 0.22em; color: #A29990;">めぐり・古物循環生活</span>
+            </div>
+          </div>
+          <p>
+            生活在循環之中，物命隨心意漫長。<br>
+            以日系簡約態度，為每件美好舊物找到珍惜它的下一位主人。
+          </p>
+          <div style="margin-top: 1.25rem; display: flex; gap: 0.75rem;">
+            <span class="eco-stamp" style="color: #A2B997; border-color: #5E7A63; background: rgba(94,122,99,0.2);">
+              全站低碳綠色流通
+            </span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>良品選物</h4>
+          <ul>
+            <li><a href="#catalogSection" onclick="filterByNav('clothes')">衣著服飾</a></li>
+            <li><a href="#catalogSection" onclick="filterByNav('bags')">包袋配飾</a></li>
+            <li><a href="#catalogSection" onclick="filterByNav('books')">書籍刊物</a></li>
+            <li><a href="#catalogSection" onclick="filterByNav('living')">生活選物</a></li>
+            <li><a href="#catalogSection" onclick="filterByNav('tech')">3C數碼</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>店鋪與理念</h4>
+          <ul>
+            <li><a href="#storySection">愛物哲學</a></li>
+            <li><a href="#processSection">讓藏寄賣流程</a></li>
+            <li><a href="#faqSection">成色分級規範</a></li>
+            <li><a href="#faqSection">循環包材計畫</a></li>
+            <li><a href="#faqSection">七天鑑賞退換</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>實體工作室（預約制）</h4>
+          <p style="font-size: 0.85rem; color: #A29990; line-height: 1.7; margin-bottom: 0.5rem;">
+            台北市松山區民生東路日和街 42 號 2 樓<br>
+            週三至週日 13:00 - 19:00 (週一二店休)
+          </p>
+          <p style="font-size: 0.82rem; color: #796F66;">
+            聯絡信箱：contact@meguri-select.tw
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 巡日選物 MEGURI. 保留所有權利。二手物品交易平台示範專案。</div>
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="#">隱私權保護政策</a>
+          <a href="#">使用者服務條款</a>
+          <a href="#">循環經濟宣言</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= 浮動互動元素與彈窗 ================= -->
+
+  <!-- 全域背景遮罩 -->
+  <div id="backdropOverlay" class="backdrop-overlay"></div>
+
+  <!-- 購物車抽屜 (Slide-over Cart Drawer) -->
+  <aside id="cartDrawer" class="drawer">
+    <div class="drawer-header">
+      <div class="drawer-title-group">
+        <h3 class="font-serif">
+          <i data-lucide="shopping-bag" style="width: 20px; height: 20px; color: #826B54;"></i>
+          購物車清單
+        </h3>
+        <span class="drawer-subtitle">只此一件・請把握專屬於您的緣分</span>
+      </div>
+      <button class="drawer-close-btn" onclick="closeCartDrawer()" title="關閉購物車">
+        <i data-lucide="x" style="width: 18px; height: 18px;"></i>
+      </button>
+    </div>
+
+    <!-- 購物車商品列表 (app.js 動態渲染) -->
+    <div class="drawer-content" id="cartDrawerItems"></div>
+
+    <!-- 購物車小計與結帳按鈕 (app.js 動態渲染) -->
+    <div class="drawer-footer" id="cartDrawerFooter"></div>
+  </aside>
+
+  <!-- 收藏夾抽屜 (Slide-over Wishlist Drawer) -->
+  <aside id="wishlistDrawer" class="drawer">
+    <div class="drawer-header">
+      <div class="drawer-title-group">
+        <h3 class="font-serif">
+          <i data-lucide="heart" style="width: 20px; height: 20px; color: #B85D43;"></i>
+          我的心儀良品
+        </h3>
+        <span class="drawer-subtitle">靜靜躺在心底的溫暖好物</span>
+      </div>
+      <button class="drawer-close-btn" onclick="closeWishlistDrawer()" title="關閉收藏清單">
+        <i data-lucide="x" style="width: 18px; height: 18px;"></i>
+      </button>
+    </div>
+
+    <!-- 收藏商品列表 -->
+    <div class="drawer-content" id="wishlistDrawerItems"></div>
+
+    <!-- 收藏底部操作 -->
+    <div class="drawer-footer" id="wishlistDrawerFooter"></div>
+  </aside>
+
+  <!-- 商品詳情彈窗 (Product Detail Modal) -->
+  <div id="productDetailModal" class="modal-center">
+    <button class="modal-close-btn" onclick="closeProductDetail()" title="關閉詳情">
+      <i data-lucide="x" style="width: 20px; height: 20px;"></i>
+    </button>
+    <div id="productDetailContent">
+      <!-- 由 app.js 動態渲染 -->
+    </div>
+  </div>
+
+  <!-- 結帳表單確認彈窗 (Checkout Modal) -->
+  <div id="checkoutModal" class="modal-center checkout-modal">
+    <button class="modal-close-btn" onclick="closeCheckoutModal()" title="關閉結帳視窗">
+      <i data-lucide="x" style="width: 20px; height: 20px;"></i>
+    </button>
+    <div id="checkoutContent">
+      <!-- 由 app.js 動態渲染 -->
+    </div>
+  </div>
+
+  <!-- 頁面腳本載入 -->
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+
+  <script>
+    // 供頁腳連結直接跳轉並篩選分類的輔助函數
+    function filterByNav(catId) {
+      const pill = document.querySelector(`.cat-pill[data-cat="${catId}"]`);
+      if (pill) {
+        pill.click();
+        scrollToCatalog();
+      }
+    }
+  </script>
+</body>
+</html>

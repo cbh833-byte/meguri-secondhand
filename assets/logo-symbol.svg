@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <style>
+      .mon-border { fill: none; stroke: #826B54; stroke-width: 3.5; stroke-miterlimit: 10; }
+      .mon-inner-ring { fill: none; stroke: #826B54; stroke-width: 1; stroke-dasharray: 2.5 3.5; opacity: 0.55; }
+      .mon-sun { fill: #B85D43; }
+      .mon-stroke { fill: none; stroke: #826B54; stroke-width: 3.8; stroke-linecap: round; stroke-linejoin: round; }
+      .mon-fill { fill: #826B54; }
+    </style>
+  </defs>
+
+  <!-- 日系雙環家紋外廓 (Double Mon Ring) -->
+  <circle cx="100" cy="100" r="92" class="mon-border"/>
+  <circle cx="100" cy="100" r="85" class="mon-inner-ring"/>
+
+  <!-- 象徵日常與時間的朝日 (Terracotta Sun Motif) -->
+  <circle cx="100" cy="54" r="15" class="mon-sun"/>
+
+  <!-- 「巡」流轉循環波紋構型 (Symbol of Continuous Re-use & Meguri) -->
+  <!-- 左側流動部 (川/辶流動勢) -->
+  <path d="M 58 64 C 48 80, 48 116, 68 138 C 76 146, 88 152, 102 152 C 124 152, 144 138, 148 118" class="mon-stroke"/>
+  <path d="M 68 84 C 62 96, 64 118, 76 130" class="mon-stroke" stroke-width="2.6"/>
+
+  <!-- 中央「巡」字核 (川之流動與循環) -->
+  <path d="M 86 80 Q 84 105 84 122" class="mon-stroke"/>
+  <path d="M 102 76 Q 102 104 102 126" class="mon-stroke"/>
+  <path d="M 118 78 Q 120 102 124 118" class="mon-stroke"/>
+
+  <!-- 底部緣結和風弧線 (Connecting Loop) -->
+  <circle cx="140" cy="132" r="3" class="mon-fill"/>
+  <circle cx="60" cy="68" r="3" class="mon-fill"/>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 300" width="100%" height="100%">
+  <defs>
+    <style>
+      .vert-title {
+        font-family: "Noto Serif TC", "Shippori Mincho", serif;
+        font-size: 26px;
+        font-weight: 600;
+        letter-spacing: 0.35em;
+        fill: #2C2825;
+      }
+      .vert-sub {
+        font-family: "Zen Maru Gothic", sans-serif;
+        font-size: 11px;
+        letter-spacing: 0.25em;
+        fill: #826B54;
+      }
+      .vert-en {
+        font-family: -apple-system, sans-serif;
+        font-size: 8px;
+        letter-spacing: 0.25em;
+        fill: #8E857C;
+        text-transform: uppercase;
+      }
+      .vert-line {
+        stroke: #826B54;
+        stroke-width: 1;
+        opacity: 0.3;
+      }
+    </style>
+  </defs>
+
+  <!-- 頂部和風家紋 (Top Mon Emblem) -->
+  <g transform="translate(40, 15) scale(0.4)">
+    <circle cx="100" cy="100" r="92" fill="none" stroke="#826B54" stroke-width="4"/>
+    <circle cx="100" cy="100" r="85" fill="none" stroke="#826B54" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.6"/>
+    <circle cx="100" cy="54" r="16" fill="#B85D43"/>
+    <path d="M 56 64 C 46 80, 46 116, 68 138 C 76 146, 88 152, 102 152 C 124 152, 144 138, 148 118" fill="none" stroke="#826B54" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 68 84 C 62 96, 64 118, 76 130" fill="none" stroke="#826B54" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 86 80 Q 84 105 84 122" fill="none" stroke="#826B54" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 102 76 Q 102 104 102 126" fill="none" stroke="#826B54" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 118 78 Q 120 102 124 118" fill="none" stroke="#826B54" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <line x1="80" y1="110" x2="80" y2="125" class="vert-line"/>
+
+  <!-- 直式排版漢字 (Vertical Japanese Noren Signboard) -->
+  <text x="80" y="155" text-anchor="middle" class="vert-title">巡</text>
+  <text x="80" y="190" text-anchor="middle" class="vert-title">日</text>
+  <text x="80" y="225" text-anchor="middle" class="vert-title">選</text>
+  <text x="80" y="260" text-anchor="middle" class="vert-title">物</text>
+
+  <!-- 印章 -->
+  <g transform="translate(68, 275) scale(0.65)">
+    <rect x="0" y="0" width="36" height="36" rx="4" fill="#B85D43"/>
+    <text x="6" y="16" fill="#FAF7F2" font-size="10" font-family="serif">古物</text>
+    <text x="6" y="28" fill="#FAF7F2" font-size="10" font-family="serif">良品</text>
+  </g>
+</svg>
