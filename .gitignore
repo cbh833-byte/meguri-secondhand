@@ -7,4 +7,5 @@ $RECYCLE.BIN/
 
 # Temporary & Server scripts
 server.ps1
+data/
 *.log

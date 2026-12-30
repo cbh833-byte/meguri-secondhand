@@ -5,94 +5,66 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>巡日選物 MEGURI ｜ 日系簡約二手與校園循環市集</title>
 
-  <!-- 品牌 Favicon (日系家紋) -->
   <link rel="icon" type="image/svg+xml" href="assets/logo-symbol.svg">
-
-  <!-- Google Fonts: 思源宋體、思源黑體、Zen Maru Gothic -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
-
-  <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
-  <!-- 既有日系樣式表 + 擴充模組樣式 -->
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/platform.css">
 </head>
 <body>
 
-  <!-- 頂部導航列（由 MeguriApp.refreshChrome() 動態繪製以支援 5 語系與即時徽章） -->
   <header class="site-header" id="siteHeader"></header>
-
-  <!-- 主視圖路由容器 -->
   <main id="appView"></main>
-
-  <!-- 頁腳（含已完成/未串接功能誠實說明） -->
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <!-- ================= 浮動互動元素與彈窗 ================= -->
   <div id="backdropOverlay" class="backdrop-overlay"></div>
 
-  <!-- 購物車抽屜 -->
   <aside id="cartDrawer" class="drawer">
     <div class="drawer-header">
       <div class="drawer-title-group">
-        <h3 class="font-serif">
-          <i data-lucide="shopping-bag" style="width:20px;height:20px;color:#826B54;"></i>
-          <span>購物車清單</span>
-        </h3>
+        <h3 class="font-serif"><i data-lucide="shopping-bag" style="width:20px;height:20px;color:#826B54;"></i> <span>購物車清單</span></h3>
         <span class="drawer-subtitle">只此一件・支援循環紙箱折抵</span>
       </div>
-      <button class="drawer-close-btn" onclick="MeguriApp.closeModals()" title="關閉">
-        <i data-lucide="x" style="width:18px;height:18px;"></i>
-      </button>
+      <button class="drawer-close-btn" onclick="MeguriApp.closeModals()" title="關閉"><i data-lucide="x" style="width:18px;height:18px;"></i></button>
     </div>
     <div class="drawer-content" id="cartDrawerItems"></div>
     <div class="drawer-footer" id="cartDrawerFooter"></div>
   </aside>
 
-  <!-- 收藏夾抽屜 -->
   <aside id="wishlistDrawer" class="drawer">
     <div class="drawer-header">
       <div class="drawer-title-group">
-        <h3 class="font-serif">
-          <i data-lucide="heart" style="width:20px;height:20px;color:#B85D43;"></i>
-          <span>我的收藏商品</span>
-        </h3>
+        <h3 class="font-serif"><i data-lucide="heart" style="width:20px;height:20px;color:#B85D43;"></i> <span>我的收藏商品</span></h3>
         <span class="drawer-subtitle">喜歡的良品先保存在這裡</span>
       </div>
-      <button class="drawer-close-btn" onclick="MeguriApp.closeModals()" title="關閉">
-        <i data-lucide="x" style="width:18px;height:18px;"></i>
-      </button>
+      <button class="drawer-close-btn" onclick="MeguriApp.closeModals()" title="關閉"><i data-lucide="x" style="width:18px;height:18px;"></i></button>
     </div>
     <div class="drawer-content" id="wishlistDrawerItems"></div>
     <div class="drawer-footer" id="wishlistDrawerFooter"></div>
   </aside>
 
-  <!-- 商品詳情彈窗 -->
   <div id="productDetailModal" class="modal-center">
-    <button class="modal-close-btn" onclick="MeguriApp.closeModals()" title="關閉詳情">
-      <i data-lucide="x" style="width:20px;height:20px;"></i>
-    </button>
+    <button class="modal-close-btn" onclick="MeguriApp.closeModals()" title="關閉詳情"><i data-lucide="x" style="width:20px;height:20px;"></i></button>
     <div id="productDetailContent"></div>
   </div>
 
-  <!-- 結帳 / 換物 / 議價 共用彈窗 -->
   <div id="checkoutModal" class="modal-center checkout-modal">
-    <button class="modal-close-btn" onclick="MeguriApp.closeModals()" title="關閉">
-      <i data-lucide="x" style="width:20px;height:20px;"></i>
-    </button>
+    <button class="modal-close-btn" onclick="MeguriApp.closeModals()" title="關閉"><i data-lucide="x" style="width:20px;height:20px;"></i></button>
     <div id="checkoutContent"></div>
   </div>
 
-  <!-- 依序載入核心模組 -->
   <script src="js/catalog.js"></script>
+  <script src="js/collections-data.js"></script>
   <script src="js/art-generator.js"></script>
   <script src="js/i18n.js"></script>
   <script src="js/data-products.js"></script>
+  <script src="js/data-expansion.js"></script>
   <script src="js/store.js"></script>
   <script src="js/views-extra.js"></script>
+  <script src="js/views-collections.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

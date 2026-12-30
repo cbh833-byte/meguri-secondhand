@@ -277,3 +277,54 @@
   .barter-card-body { grid-template-columns: 1fr; text-align: center; }
   .form-row-2 { grid-template-columns: 1fr; }
 }
+
+/* ===== v3 擴充樣式：收藏專區、次導覽、分頁、誠實圖片標籤、時間軸 ===== */
+.sub-feature-bar {
+  background: var(--bg-sand);
+  border-top: 1px solid var(--border-light);
+  overflow-x: auto;
+}
+.sub-feature-inner {
+  display: flex; align-items: center; gap: 1.25rem;
+  height: 36px; white-space: nowrap; font-size: 0.78rem; color: var(--text-sub);
+}
+.sub-feature-inner a:hover { color: var(--brand-coffee); font-weight: 500; }
+
+.collection-hero {
+  background: linear-gradient(135deg, #F5EFEB 0%, #EFE9E1 50%, #EDF1EC 100%);
+  border-bottom: 1px solid var(--border-light);
+  padding: 3rem 0 2.5rem;
+  text-align: center;
+}
+.collection-hero h1 { font-size: 2.1rem; margin: 0.7rem 0 0.6rem; }
+.collection-hero p { max-width: 680px; margin: 0 auto 1.25rem; color: var(--text-sub); font-size: 0.92rem; }
+.collection-quick-links { display: flex; gap: 0.65rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.1rem; }
+.series-nav-strip { display: flex; gap: 0.45rem; justify-content: center; flex-wrap: wrap; }
+
+.badge-ref { background: rgba(94, 122, 99, 0.9); color: #fff; font-size: 0.62rem; padding: 2px 5px; border-radius: 3px; }
+.badge-real { background: rgba(44, 40, 37, 0.88); color: #fff; font-size: 0.62rem; padding: 2px 5px; border-radius: 3px; }
+.badge-spec { background: rgba(130, 107, 84, 0.84); color: #fff; font-size: 0.62rem; padding: 2px 5px; border-radius: 3px; }
+
+.pc-meta-box {
+  background: #F4F1F6; border: 1px solid rgba(110, 96, 125, 0.25);
+  border-radius: var(--radius-md); padding: 0.75rem 0.95rem;
+  font-size: 0.8rem; color: var(--text-sub); margin-bottom: 0.75rem; line-height: 1.65;
+}
+.pc-meta-box strong { color: #4A3E54; display: block; margin-bottom: 2px; }
+
+.pagination-bar {
+  display: flex; align-items: center; justify-content: center; gap: 0.4rem;
+  margin-top: 2rem; flex-wrap: wrap;
+}
+.page-btn {
+  min-width: 36px; height: 36px; padding: 0 0.7rem;
+  border-radius: var(--radius-sm); border: 1px solid var(--border-light);
+  background: #fff; color: var(--text-sub); font-size: 0.82rem;
+}
+.page-btn:hover:not(:disabled) { border-color: var(--brand-coffee); color: var(--brand-coffee); }
+.page-btn.active { background: var(--brand-coffee); color: #fff; border-color: var(--brand-coffee); }
+.page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.timeline-group { margin-bottom: 2.5rem; }
+.timeline-date { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px dashed var(--border-medium); }
+
